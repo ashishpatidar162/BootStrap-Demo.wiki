@@ -19,3 +19,12 @@ CSS Flexible Box Module-> one-dimensional layout model
 * alignment
 * order of items
 * bootstrap 4 is built on top of the flex layout
+
+## Terminology
+* Flex Container
+* Flex Items
+### Flexbox axes
+* Main Axis
+ Horizontale -> Main start -  Main size - Main end
+* Cross Axis
+ Vertical -> Cross start - Cross size - Cross end
