@@ -12,3 +12,10 @@ CSS Flexible Box Module-> one-dimensional layout model
 * Inline, for text
 * Table, for two-dimensional table data
 * Positioned, for the explicit position of an element
+# Why Flexbox?
+* a lot of flexibility
+* arrange items
+* spacing
+* alignment
+* order of items
+* bootstrap 4 is built on top of the flex layout
