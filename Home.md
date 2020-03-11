@@ -25,6 +25,6 @@ CSS Flexible Box Module-> one-dimensional layout model
 * Flex Items
 ### Flexbox axes
 * Main Axis
- Horizontale -> Main start -  Main size - Main end
+( Horizontale -> Main start -  Main size - Main end)
 * Cross Axis
- Vertical -> Cross start - Cross size - Cross end
+ ( Vertical -> Cross start - Cross size - Cross end)
