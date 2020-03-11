@@ -31,7 +31,6 @@ CSS Flexible Box Module-> one-dimensional layout model
 # Flex Container Properties
 * display
 * flex-direction
-* flex-direction
 * flex-wrap
 * flex-flow
 * justify-content
