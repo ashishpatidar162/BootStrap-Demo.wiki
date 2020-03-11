@@ -28,3 +28,12 @@ CSS Flexible Box Module-> one-dimensional layout model
 ( Horizontale -> Main start -  Main size - Main end)
 * Cross Axis
  ( Vertical -> Cross start - Cross size - Cross end)
+# Flex Container Properties
+* display
+* flex-direction
+* flex-direction
+* flex-wrap
+* flex-flow
+* justify-content
+* align-items
+* align-content
