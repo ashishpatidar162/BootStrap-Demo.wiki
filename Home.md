@@ -107,3 +107,7 @@ CSS Flexible Box Module-> one-dimensional layout model
     Set the initail size of a flex item.
     Pixels, percentages or relative units.
     Default value is auto.
+### flex
+    Short hand for flex grow, flex shrink and flex basis.
+* flex: flex-grow flex-shrink flex-basis
+* flex: 2 5 200px;
