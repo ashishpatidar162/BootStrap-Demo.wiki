@@ -111,3 +111,7 @@ CSS Flexible Box Module-> one-dimensional layout model
     Short hand for flex grow, flex shrink and flex basis.
 * flex: flex-grow flex-shrink flex-basis
 * flex: 2 5 200px;
+### align-self
+    Align the items individually.
+    Values like auto, flex-start, flex-end, center and stretch.
+    Overrides the align-items value of the flex container.
