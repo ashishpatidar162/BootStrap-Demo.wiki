@@ -74,3 +74,12 @@ CSS Flexible Box Module-> one-dimensional layout model
 * center
 * baseline
 * stretch
+### align-content
+    Aligns lines of content along the cross axis and distribute any extra
+    spacing in the parent container.
+* flex-start
+* flex-end
+* center
+* space-between
+* space-around
+* stretch
