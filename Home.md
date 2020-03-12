@@ -36,3 +36,8 @@ CSS Flexible Box Module-> one-dimensional layout model
 * justify-content
 * align-items
 * align-content
+## display
+   Create either a block level or inline level flex container.
+* flex
+* inline-flex
+  
