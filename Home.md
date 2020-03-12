@@ -98,3 +98,8 @@ CSS Flexible Box Module-> one-dimensional layout model
     Relative to the other items in the container.
     Default value is 0 - items do not grow.
     flex-grow value of 1 - flex items grow evenly.
+### flex-shrink
+     Dictates the shrink factor of the flex items when the default size of flex items is larger than the flex 
+     container.
+     Relative to the other items in the container.
+     Default value is 1.
