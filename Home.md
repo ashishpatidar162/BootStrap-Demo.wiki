@@ -40,4 +40,7 @@ CSS Flexible Box Module-> one-dimensional layout model
    Create either a block level or inline level flex container.
 * flex
 * inline-flex
+* block
+* inline-block
+* none
   
