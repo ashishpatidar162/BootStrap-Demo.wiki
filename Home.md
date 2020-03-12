@@ -103,3 +103,7 @@ CSS Flexible Box Module-> one-dimensional layout model
      container.
      Relative to the other items in the container.
      Default value is 1.
+### flex-basis
+    Set the initail size of a flex item.
+    Pixels, percentages or relative units.
+    Default value is auto.
