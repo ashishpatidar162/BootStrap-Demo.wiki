@@ -83,3 +83,13 @@ CSS Flexible Box Module-> one-dimensional layout model
 * space-between
 * space-around
 * stretch
+# Flex item properties
+* order
+* flex-grow
+* flex-shrink
+* flex-basis
+* flex
+* align-self
+## order
+   Control the order of items in the flex container.
+   Integer value 
