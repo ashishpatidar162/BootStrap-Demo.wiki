@@ -67,3 +67,10 @@ CSS Flexible Box Module-> one-dimensional layout model
 * space-between
 * space-around
 * space-evenly
+### align-items
+    Align items along the cross axis.
+* flex-start
+* flex-end
+* center
+* baseline
+* stretch
