@@ -43,4 +43,14 @@ CSS Flexible Box Module-> one-dimensional layout model
 * block
 * inline-block
 * none
-  
+### flex-direction
+    Sets the direction of main axis.
+* row
+* row-reverse
+* column
+* column-reverse
+#### flex-wrap  
+     Control the wrapping of flex items within the container.
+* nowrap
+* wrap
+* wrap-reverse
