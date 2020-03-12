@@ -56,4 +56,4 @@ CSS Flexible Box Module-> one-dimensional layout model
 * wrap-reverse
 ##### flex-flow
       Shorthand for flex direction and flex wrap.
-* flex-flow: <flex-direction> <flex-wrap>
+* flex-flow:  flex-direction flex-wrap
