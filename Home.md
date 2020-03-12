@@ -49,16 +49,16 @@ CSS Flexible Box Module-> one-dimensional layout model
 * row-reverse
 * column
 * column-reverse
-#### flex-wrap  
+### flex-wrap  
      Control the wrapping of flex items within the container.
 * nowrap
 * wrap
 * wrap-reverse
-##### flex-flow
+### flex-flow
       Shorthand for flex direction and flex wrap.
 * flex-flow:  flex-direction flex-wrap
 * flex-flow: row-reverse wrap-reverse;
-## justify-content
+### justify-content
         Align items and distribute any extra spacing in the parent container.
         The alignment is always along the main axis.
 * flex-start
