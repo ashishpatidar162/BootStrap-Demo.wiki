@@ -91,5 +91,10 @@ CSS Flexible Box Module-> one-dimensional layout model
 * flex
 * align-self
 ## order
-   Control the order of items in the flex container.
+   Control the order of items in the flex container.the 
    Integer value 
+### flex-grow  
+    Dictates what amount of the available space inside the flex container the item should take up.
+    Relative to the other items in the container.
+    Default value is 0 - items do not grow.
+    flex-grow value of 1 - flex items grow evenly.
