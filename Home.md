@@ -116,3 +116,7 @@ CSS Flexible Box Module-> one-dimensional layout model
     Values like auto, flex-start, flex-end, center and stretch.
     Overrides the align-items value of the flex container.
 ### Referal Link
+https://getbootstrap.com/docs/4.4/layout/grid/
+https://getbootstrap.com/docs/4.4/components
+https://getbootstrap.com/docs/4.4/utilities/flex/
+https://github.com/angular/flex-layout/wiki/Responsive-API
